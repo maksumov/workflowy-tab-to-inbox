@@ -1,0 +1,12 @@
+{
+  "name": "workflowy-tab-to-inbox",
+  "version": "0.1.0",
+  "description": "Chrome MV3 extension",
+  "type": "module",
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.0"
+  }
+}
